@@ -1,4 +1,4 @@
-# Vertex AI Studio Frontend App with Node.js Backend
+# RETAIL & COMMERCE APP FOR GAMING UTILITIES WITH AI POWERED SUGGESTIONS
 
 This repository contains a frontend and a Node.js backend, designed to run together.
 The backend acts as a proxy, handling Google Cloud API calls.
